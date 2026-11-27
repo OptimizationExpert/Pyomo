@@ -24,7 +24,7 @@ soc0 = 9  # initial inventory
 
 Pe = {t: model.new_int_var(0, 20, f"PE {t}") for t in Times}
 Ue = {t: model.new_bool_var(f"UE {t}") for t in Times}
-Pr = {t: model.new_int_var(0, 20, f"Pr {t}") for t in Times}
+Pr = {t: model.new_int_var(0, 30, f"Pr {t}") for t in Times}
 Ur = {t: model.new_bool_var(f"Ur {t}") for t in Times}
 soc = {t: model.new_int_var(0, 35, f"PE {t}") for t in Times}
 
