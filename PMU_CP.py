@@ -11,7 +11,7 @@ PMU allocation finds the fewest buses to equip with PMUs so that every bus in th
  Developed by: Dr. Alireza Soroudi
  Website     : https://optexpert.org/
  Contact     : https://t.me/pypyid
- Udemy course discount Coupon : https://www.udemy.com/course/ortools-course/?couponCode=DISCOUNT_ORTOOLS
+ Udemy course discount Coupon : https://www.udemy.com/course/ortools-course/?couponCode=ORTOOLSDEC26
  Power System Optimization Course: https://optexpert.org/courses/advanced-power-system/
 ================================================================================
 """
