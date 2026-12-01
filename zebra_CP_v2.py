@@ -7,6 +7,7 @@
  Developed by: Dr. Alireza Soroudi
  Website     : https://optexpert.org/
  Contact     : https://t.me/pypyid
+ Udemy course : https://www.udemy.com/course/ortools-course/?couponCode=ORTOOLSDEC26
 ================================================================================
 """
 from ortools.sat.python import cp_model
