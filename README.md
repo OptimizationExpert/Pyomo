@@ -281,7 +281,7 @@ Open any notebook with its **Open in Colab** badge, or start from
 | 🎓 Udemy course | [Pyomo Bootcamp: Python Optimization from Beginner to Advanced](https://www.udemy.com/course/optimization-in-python/?couponCode=PYOMONOV26) |
 | 🎓 Udemy course | [Power System Optimization in GAMS](https://www.udemy.com/course/powersystemopt/?couponCode=GAMSPOWERNOV26) |
 | 🎓 Udemy course | [Power System Optimization in Pyomo](https://www.udemy.com/course/power-system-optimization-in-pyomo-p1/?couponCode=PYOMOPOWERNOV26) |
-| 🎓 Udemy course | [Google OR-Tools in Python](https://www.udemy.com/course/ortools-course/?couponCode=ORTOOLSNOV26) |
+| 🎓 Udemy course | [Google OR-Tools in Python](https://www.udemy.com/course/ortools-course/?couponCode=ORTOOLSDEC26) |
 | 👤 LinkedIn | [Alireza Soroudi](https://www.linkedin.com/in/soroudi/) |
 
 ---

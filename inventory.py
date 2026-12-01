@@ -4,7 +4,7 @@ Developed by: Dr. Alireza Soroudi
  Website     : https://optexpert.org/
  Contact     : https://t.me/pypyid
  udemy courses :
- ORTools --> https://www.udemy.com/course/ortools-course/?couponCode=ORTOOLSNOV26
+ ORTools --> https://www.udemy.com/course/ortools-course/?couponCode=ORTOOLSDEC26
 
 
 Problem
